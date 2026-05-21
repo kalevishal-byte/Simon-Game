@@ -1,0 +1,58 @@
+body {
+  text-align: center;
+}
+
+.Main {
+  display: flex;
+  justify-content: center;
+}
+
+.box {
+  height: 200px;
+  width: 200px;
+  border: 2px solid black;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow: 5px 5px 10px black;
+  transition: box-shadow 0.3s ease-in-out;
+  
+}
+
+.one {
+  background-color: #6d94c5;
+}
+
+.two {
+  background-color: #ffe797;
+}
+
+.three {
+  background-color: #c2a68c;
+}
+
+.four {
+  background-color: #fdaaaa;
+}
+
+.flash {
+  background-color: white;
+}
+
+.userflash {
+  background-color: green;
+}
+
+h1 {
+  background-color: black;
+  color: white;
+}
+
+h4 {
+  background-color: black;
+  color: yellow;
+  font-size: 20px;
+}
+
+.box:hover {
+  box-shadow: 10px 10px 30px black;
+}
